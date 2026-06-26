@@ -1,0 +1,15 @@
+HYPOTHESIS TEST RESULTS
+========================================
+
+1. One Sample t-Test
+t-statistic = -2.6307
+p-value = 0.0099
+
+2. Independent t-Test
+t-statistic = 0.1303
+p-value = 0.8968
+
+3. ANOVA
+F-statistic = 2.1644
+p-value = 0.0972
+

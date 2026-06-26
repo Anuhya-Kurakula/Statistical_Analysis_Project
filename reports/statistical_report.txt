@@ -1,0 +1,32 @@
+
+============================================
+STATISTICAL ANALYSIS REPORT
+============================================
+
+Average Total Sales : 123650.48
+
+Median Total Sales : 97955.50
+
+Standard Deviation : 100161.09
+
+Minimum Sales : 6540.00
+
+Maximum Sales : 373932.00
+
+Correlation (Price vs Total Sales)
+
+Calculated Successfully
+
+95% Confidence Interval
+
+Calculated Successfully
+
+Regression Analysis
+
+Completed Successfully
+
+Hypothesis Tests
+
+Completed Successfully
+
+============================================

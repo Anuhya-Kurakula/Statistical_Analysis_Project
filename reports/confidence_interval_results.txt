@@ -1,0 +1,9 @@
+CONFIDENCE INTERVAL REPORT
+==================================================
+
+Average Total Sales : 123650.48
+Sample Size : 100
+Standard Deviation : 100161.09
+Standard Error : 10016.11
+95% Confidence Interval : (103776.35, 143524.61)
+Margin of Error : ±19874.13

@@ -1,0 +1,8 @@
+LINEAR REGRESSION REPORT
+========================================
+
+Coefficient : 4.75
+Intercept : -872.53
+R² Score : 0.3599
+Regression Equation:
+Total Sales = -872.53 + (4.75 × Price)
